@@ -1,7 +1,7 @@
 {
-  "version": "1.6.44",
-  "notes": ["Write your first change here", "Write your second change here"],
-  "url": "https://github.com/T3JABALI/connect-updates/releases/download/v1.6.44/connect.apk",
-  "sha256": "2d91a7a3e95cd75e03697650755ecfd8b177a157805a7cc1165d6b71e81836fe",
+  "version": "1.6.54",
+  "notes": ["Your first change", "Your second change"],
+  "url": "https://github.com/T3JABALI/connect-updates/releases/download/v1.6.54/connect.apk",
+  "sha256": "3b5f46c937c28933fef12beb6ff520d6679fc9dc660cb5275714fa06b2ad5600",
   "required": false
 }
