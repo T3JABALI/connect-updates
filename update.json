@@ -1,6 +1,7 @@
 {
-  "version": "1.6.33",
-  "notes": ["Faster inbox", "Bug fixes"],
-  "url": "",
+  "version": "1.6.44",
+  "notes": ["Write your first change here", "Write your second change here"],
+  "url": "https://github.com/T3JABALI/connect-updates/releases/download/v1.6.44/connect.apk",
+  "sha256": "2d91a7a3e95cd75e03697650755ecfd8b177a157805a7cc1165d6b71e81836fe",
   "required": false
 }
