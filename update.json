@@ -1,7 +1,14 @@
 {
-  "version": "1.6.54",
-  "notes": ["Your first change", "Your second change"],
-  "url": "https://github.com/T3JABALI/connect-updates/releases/download/v1.6.54/connect.apk",
-  "sha256": "3b5f46c937c28933fef12beb6ff520d6679fc9dc660cb5275714fa06b2ad5600",
+  "version": "1.6.500",
+  "notes": [
+    "📱 Manage multiple devices: pair as many phones as you need and control them all from one AB Connect.",
+    "🔗 Connect your dialers in seconds: link every phone to your Connect so each one is ready to work.",
+    "✅ Stay connected, stay earning: keep your dialers connected so they always receive their tasks.",
+    "⚡ Built for volume: AB Connect handles more than 10,000 transactions every day.",
+    "🎯 Send offers where you want them: redirect chosen offers straight to the dialer app you pick.",
+    "📶 Works even without data: as long as your devices are paired on the same Wi-Fi, they stay connected."
+  ],
+  "url": "https://github.com/T3JABALI/connect-updates/releases/download/v1.6.500/AutoBingwa-Connect-1.6.500.apk",
+  "sha256": "dd42b5ba55380265dc754424cefa1896e8f4efe40b68f9050c6c1aa9dae6448a",
   "required": false
 }
