@@ -1,12 +1,6 @@
 {
   "version": "1.6.666",
-  "notes": ["Bug fixes and improvements"
-   "📱 Manage multiple devices: pair as many phones as you need and control them all from one AB Connect.",
-    "🔗 Connect your dialers in seconds: link every phone to your Connect so each one is ready to work.",
-    "✅ Stay connected, stay earning: keep your dialers connected so they always receive their tasks.",
-    "⚡ Built for volume: AB Connect handles more than 10,000 transactions every day.",
-    "🎯 Send offers where you want them: redirect chosen offers straight to the dialer app you pick.",
-    "📶 Works even without data: as long as your devices are paired on the same Wi-Fi, they stay connected."],
+  "notes": ["Bug fixes and improvements"],
   "url": "https://github.com/T3JABALI/connect-updates/releases/download/v1.6.666/connect.apk",
   "sha256": "a2e4414efafcf2c4087bfea8126098da54f04f563e86fe7bae4471b9d3997462",
   "required": false
